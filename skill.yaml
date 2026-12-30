@@ -1,0 +1,5 @@
+name: "meta_pixel_server_tracking"
+title: "Meta Pixel + Free Server-Side Tracking (Final System)"
+description: "Set up Topu's final Meta Pixel + free Cloudflare server-side (CAPI) tracking for any WooCommerce client site in one pass: browser+server PageView/ViewContent/AddToCart/InitiateCheckout/Lead, Purchase only on order Completed, advanced matching 9/9. Use whenever Topu asks for pixel setup or server-side tracking for a new website/client."
+category: "Work and knowledge"
+include_in_prompt: true
